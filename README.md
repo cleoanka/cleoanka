@@ -1,7 +1,7 @@
-<a href="https://www.cleoanka.com/en/"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cleoanka/cleoanka/main/assets/hero-dark.svg">
   <img src="https://raw.githubusercontent.com/cleoanka/cleoanka/main/assets/hero-light.svg" width="100%" alt="cleoanka, Hikmetullah Çevik. Learning without backprop, simulators, road vision and native macOS tools.">
-</picture></a>
+</picture>
 
 I'm a student building learning systems, simulators and tools. Mostly Python, Rust and Swift, mostly on Apple Silicon.
 
