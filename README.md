@@ -1,6 +1,6 @@
 <a href="https://www.cleoanka.com/en/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="cleoanka, Hikmetullah Çevik. Learning without backprop, simulators, road vision and native macOS tools.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cleoanka/cleoanka/main/assets/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/cleoanka/cleoanka/main/assets/hero-light.svg" width="100%" alt="cleoanka, Hikmetullah Çevik. Learning without backprop, simulators, road vision and native macOS tools.">
 </picture></a>
 
 I'm a student building learning systems, simulators and tools. Mostly Python, Rust and Swift, mostly on Apple Silicon.
@@ -24,12 +24,10 @@ I'm a student building learning systems, simulators and tools. Mostly Python, Ru
 
 Each result is pinned to a commit and re-run on a schedule in CI. The badges are live.
 
-| Claim | Published | Status |
-|:--|:--|:--|
-| **atlas** classifies MNIST from one label per class | 94.7% | [![atlas-001](https://www.cleoanka.com/badge/atlas-001.svg)](https://github.com/cleoanka/ledger/blob/main/claims/atlas-001.json) |
-| **aura-mind** learns 3 permuted-digit tasks in a row without forgetting | BWT +0.000 | [![aura-mind-001](https://www.cleoanka.com/badge/aura-mind-001.svg)](https://github.com/cleoanka/ledger/blob/main/claims/aura-mind-001.json) |
-| **volterra** integrates sin(2t) twice with Chebyshev quadrature | max error ~9×10⁻¹⁶ | [![volterra-001](https://www.cleoanka.com/badge/volterra-001.svg)](https://github.com/cleoanka/ledger/blob/main/claims/volterra-001.json) |
-| **unscratchable** repairs every corruption within its parity budget | 0 failures | [![unscratchable-001](https://www.cleoanka.com/badge/unscratchable-001.svg)](https://github.com/cleoanka/ledger/blob/main/claims/unscratchable-001.json) |
+- **atlas** classifies MNIST from one label per class: **94.7%**<br>[![atlas-001](https://www.cleoanka.com/badge/atlas-001.svg)](https://github.com/cleoanka/ledger/blob/main/claims/atlas-001.json)
+- **aura-mind** learns 3 permuted-digit tasks in a row without forgetting: **BWT +0.000**<br>[![aura-mind-001](https://www.cleoanka.com/badge/aura-mind-001.svg)](https://github.com/cleoanka/ledger/blob/main/claims/aura-mind-001.json)
+- **volterra** integrates sin(2t) twice with Chebyshev quadrature: **max error ~9×10⁻¹⁶**<br>[![volterra-001](https://www.cleoanka.com/badge/volterra-001.svg)](https://github.com/cleoanka/ledger/blob/main/claims/volterra-001.json)
+- **unscratchable** repairs every corruption within its parity budget: **0 failures**<br>[![unscratchable-001](https://www.cleoanka.com/badge/unscratchable-001.svg)](https://github.com/cleoanka/ledger/blob/main/claims/unscratchable-001.json)
 
 ### Projects
 
